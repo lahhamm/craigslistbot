@@ -1,0 +1,22 @@
+{
+  "name": "craigslist-monitor",
+  "version": "1.0.0",
+  "description": "Scrapes Craigslist search pages, filters leads by intent, drafts pitch emails via Claude, and emails notifications.",
+  "type": "commonjs",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "run-once": "node runOnce.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "better-sqlite3": "^11.5.0",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.4.5",
+    "node-cron": "^3.0.3",
+    "resend": "^4.0.1"
+  }
+}

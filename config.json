@@ -1,0 +1,37 @@
+{
+  "_SCRAPING_NOTE": "Craigslist discontinued RSS site-wide around 2020 (?format=rss returns HTTP 403 for every city). poller.js now scrapes these plain search URLs directly via cheerio, parsing the hidden no-JS fallback markup (<ol class=\"cl-static-search-results\">) that Craigslist still server-renders into every search page. That fallback only contains title, link, price, and sometimes location -- it has no post date and no description/snippet, so keyword filtering runs on title text only (a narrower match surface than the original title+description RSS approach).",
+  "feeds": [
+    { "url": "https://boise.craigslist.org/search/cpg", "label": "Boise - computer gigs" },
+    { "url": "https://tucson.craigslist.org/search/cpg", "label": "Tucson - computer gigs" },
+    { "url": "https://reno.craigslist.org/search/cpg", "label": "Reno - computer gigs" },
+    { "url": "https://cosprings.craigslist.org/search/cpg", "label": "Colorado Springs - computer gigs" },
+    { "url": "https://fresno.craigslist.org/search/cpg", "label": "Fresno - computer gigs" },
+    { "url": "https://sacramento.craigslist.org/search/cpg", "label": "Sacramento - computer gigs" },
+    { "url": "https://albuquerque.craigslist.org/search/cpg", "label": "Albuquerque - computer gigs" },
+    { "url": "https://spokane.craigslist.org/search/cpg", "label": "Spokane - computer gigs" },
+    { "url": "https://chattanooga.craigslist.org/search/cpg", "label": "Chattanooga - computer gigs" },
+    { "url": "https://knoxville.craigslist.org/search/cpg", "label": "Knoxville - computer gigs" },
+    { "url": "https://boulder.craigslist.org/search/cpg", "label": "Boulder - computer gigs" },
+    { "url": "https://madison.craigslist.org/search/cpg", "label": "Madison - computer gigs" },
+    { "url": "https://desmoines.craigslist.org/search/cpg", "label": "Des Moines - computer gigs" },
+    { "url": "https://tulsa.craigslist.org/search/cpg", "label": "Tulsa - computer gigs" },
+    { "url": "https://littlerock.craigslist.org/search/cpg", "label": "Little Rock - computer gigs" },
+    { "url": "https://asheville.craigslist.org/search/cpg", "label": "Asheville - computer gigs" },
+    { "url": "https://wilmington.craigslist.org/search/cpg", "label": "Wilmington - computer gigs" },
+    { "url": "https://fortcollins.craigslist.org/search/cpg", "label": "Fort Collins - computer gigs" },
+    { "url": "https://eugene.craigslist.org/search/cpg", "label": "Eugene - computer gigs" },
+    { "url": "https://bozeman.craigslist.org/search/cpg", "label": "Bozeman - computer gigs" }
+  ],
+  "includeKeywords": [
+    "website", "chatbot", "receptionist", "missed calls", "automation",
+    "shopify", "landing page", "ai agent"
+  ],
+  "excludeKeywords": [
+    "equity only", "unpaid", "intern", "volunteer",
+    "survey", "focus group", "earn money", "work from home",
+    "no experience needed", "sign up to start", "clinical trial"
+  ],
+  "myServices": "AI voice receptionists, chatbots, websites, Shopify setup, automation tools",
+  "myName": "Adam",
+  "notifyEmail": "lahhamadam00@gmail.com"
+}
