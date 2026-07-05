@@ -5,7 +5,7 @@ const { loadConfig } = require('./loadConfig');
 const { pollAllFeeds } = require('./poller');
 
 const config = loadConfig();
-const schedule = process.env.POLL_CRON || '*/35 * * * *';
+const schedule = process.env.POLL_CRON || '0 */4 * * *';
 
 async function runPoll() {
   try {
